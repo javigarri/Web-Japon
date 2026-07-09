@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Consejos de Viaje - Japón</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Reference the parent folder's styles.css -->
+    <link rel="stylesheet" href="../styles.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        .tips-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+        .tip-card {
+            background: white;
+            border-radius: 12px;
+            padding: 1.5rem;
+            border-top: 4px solid var(--accent-red);
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            transition: transform 0.3s ease;
+        }
+        .tip-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(230,57,70,0.15);
+        }
+        .tip-icon {
+            background: var(--bg-color);
+            color: var(--accent-red);
+            width: 40px;
+            height: 40px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 8px;
+            margin-bottom: 1rem;
+        }
+        .tip-card h3 {
+            font-size: 1.2rem;
+            margin-bottom: 0.8rem;
+            color: var(--text-main);
+        }
+        .tip-card p {
+            font-size: 0.95rem;
+            color: var(--text-muted);
+            margin-bottom: 0.5rem;
+        }
+        .tip-card ul {
+            list-style: none;
+            padding: 0;
+            margin-top: 1rem;
+        }
+        .tip-card ul li {
+            position: relative;
+            padding-left: 1.2rem;
+            font-size: 0.9rem;
+            margin-bottom: 0.5rem;
+            color: var(--text-muted);
+        }
+        .tip-card ul li::before {
+            content: '•';
+            color: var(--accent-red);
+            position: absolute;
+            left: 0;
+            font-weight: bold;
+        }
+        .back-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            color: var(--accent-red);
+            text-decoration: none;
+            font-weight: 600;
+            margin-bottom: 2rem;
+        }
+        .back-link:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <header class="navbar" style="position:static;">
+        <div class="nav-container">
+            <a href="../index.html" class="logo">
+                <div class="logo-dot"></div>
+                Javigarri
+            </a>
+        </div>
+    </header>
+
+    <main style="padding: 4rem 5%; background-color: var(--bg-color); min-height: 100vh;">
+        <div class="container">
+            <a href="../index.html" class="back-link"><i data-lucide="arrow-left"></i> Volver a la Guía Principal</a>
+            
+            <div class="section-header">
+                <h1 style="font-size: 2.5rem; margin-bottom: 0.5rem;">Consejos Rápidos para Japón</h1>
+                <p class="section-desc">Un resumen directo y sin rodeos de los mejores tips y secretos locales extraídos de las redes sociales.</p>
+            </div>
+
+            <div class="tips-grid">
+                
+                <!-- Tip 1 -->
+                <div class="tip-card">
+                    <div class="tip-icon"><i data-lucide="train"></i></div>
+                    <h3>Cómo coger un Shinkansen (Tren Bala)</h3>
+                    <p>Subir al tren más rápido de Japón puede intimidar la primera vez. El truco principal está en <strong>interpretar bien el billete</strong> (saber tu coche y asiento) y buscar las marcas pintadas en el andén, ya que el tren para exactamente ahí con precisión milimétrica.</p>
+                </div>
+
+                <!-- Tip 2 -->
+                <div class="tip-card">
+                    <div class="tip-icon"><i data-lucide="utensils"></i></div>
+                    <h3>¿Qué hacer y comer en Takayama?</h3>
+                    <p><strong>Cosas que hacer:</strong> Disfrutar de un Ryokan y sus Onsen (lo más importante), visitar el mercado matutino, vestirse con kimono, escaparte a Shirakawa-go y comprar un muñeco Sarubobo.</p>
+                    <p><strong>Qué comer:</strong> Mitarashi dango, leche y miel locales, senbei, chips de boniato, cata de sake, udon y soba. <em>*Nota local: No recomiendan especialmente gastar en carne de Hida, aunque es muy famosa.</em></p>
+                </div>
+
+                <!-- Tip 3 -->
+                <div class="tip-card">
+                    <div class="tip-icon"><i data-lucide="map-pin"></i></div>
+                    <h3>¿Merece la pena ir a Takayama?</h3>
+                    <p><strong>Depende de tus gustos.</strong> Si buscas naturaleza, pueblos tradicionales y descansar del barullo de la ciudad, sí. Pero si es tu primer viaje y quieres ver "lo típico", no es imprescindible. Los locales van a Takayama a descansar, no a hacer turismo intensivo.</p>
+                </div>
+
+                <!-- Tip 4 -->
+                <div class="tip-card">
+                    <div class="tip-icon"><i data-lucide="ferris-wheel"></i></div>
+                    <h3>No vayas a la noria del Don Quijote</h3>
+                    <p>Si estás en Osaka, evita la pequeña noria de Dotonbori (tiene vistas limitadas y suele decepcionar). Mejor invierte tu tiempo en:</p>
+                    <ul>
+                        <li><strong>Noria del HEP FIVE (Umeda):</strong> Vistas espectaculares a rascacielos.</li>
+                        <li><strong>Noria de Tempozan:</strong> Junto al puerto, de las más grandes de Japón. Preciosa al atardecer.</li>
+                    </ul>
+                </div>
+
+                <!-- Tip 5 -->
+                <div class="tip-card">
+                    <div class="tip-icon"><i data-lucide="clock"></i></div>
+                    <h3>Horarios de tren que debes EVITAR</h3>
+                    <p>Para no acabar aplastado en un vagón, evita viajar entre las <strong>7:00-9:00</strong> y las <strong>17:00-19:00</strong>. Mejor coger los trenes a partir de las 9:30 o pasadas las 19:30.</p>
+                    <p>Tampoco cojas <strong>el último tren del día</strong>: Suele ir lleno de gente ruidosa o que ha bebido de más.</p>
+                </div>
+
+                <!-- Tip 6 -->
+                <div class="tip-card">
+                    <div class="tip-icon"><i data-lucide="smartphone"></i></div>
+                    <h3>Nuevas Apps Súper Útiles</h3>
+                    <ul>
+                        <li><strong>ChargeSPOT:</strong> Para alquilar baterías portátiles (powerbanks) en tiendas.</li>
+                        <li><strong>MyMizu:</strong> Mapa de fuentes para rellenar tu botella gratis.</li>
+                        <li><strong>Payke:</strong> Escanea códigos de barras de productos japoneses y te los traduce.</li>
+                        <li><strong>Calculadora del iPhone:</strong> Muy rápida para convertir yenes a euros.</li>
+                    </ul>
+                </div>
+
+                <!-- Tip 7 -->
+                <div class="tip-card">
+                    <div class="tip-icon"><i data-lucide="shopping-bag"></i></div>
+                    <h3>El mejor Don Quijote (Donki) de Japón</h3>
+                    <p>Se encuentra en <strong>Shin-Okubo (el barrio coreano de Tokio)</strong>. Es el mejor porque solo tiene una planta llana y pasillos muy anchos (a diferencia del resto que son agobiantes).</p>
+                    <p><strong>Qué comprar:</strong> KitKats de sabores raros, cosmética japonesa (Kose, Labo Labo) y productos baratos de la marca blanca de Donki.</p>
+                </div>
+
+            </div>
+        </div>
+    </main>
+
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>
